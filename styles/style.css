@@ -289,6 +289,25 @@
     width: 50%;
     justify-self: end;
   } 
+  /* Основной контент */
+
+  .content {
+    gap: 80px;
+    padding: 60px 20px;
+  }
+
+  /* Текстовые секции */
+
+  .content__section {
+    grid-template-columns: 1fr 2fr;
+    align-items: start;
+  }
+
+  /* Вторая текстовая секция */
+
+  .content__section_factors .content__cards {
+    grid-column: 1 / -1;
+  }
 }
 
 /* Десктопная версия */
@@ -301,5 +320,23 @@
 
   .header__theme-menu-list {
     flex-direction: row;
+  }
+
+  /* Текстовые секции */
+
+  .content__section {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .content__cards {
+    grid-column: 2 / -1;
+  }
+
+  /* Вторая текстовая секция */
+
+  .content__section_factors .content__cards {
+    grid-column: 1 / -1;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: start;
   }
 }
