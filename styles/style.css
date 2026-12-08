@@ -190,6 +190,12 @@
   font-weight: 700;
 }
 
+/* Заголовки советов */
+
+.content__card-title_regular {
+  font-weight: 400;
+}
+
 /* Текстовые ссылки */
 
 .content__link {
