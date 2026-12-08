@@ -253,3 +253,35 @@
 .footer__title {
   text-shadow: 2px 2px 0 var(--accent-color, #ff0070);
 }
+
+/* Планшетная версия */
+
+@media (min-width: 768px) {
+  .header {
+    padding: 20px;
+  }
+
+  .decorated-zone::before {
+    top: 20px;
+    right: 20px;
+  }
+
+  .decorated-zone::after {
+    bottom: 20px;
+    left: 20px;
+  }
+
+  .header__rec {
+    top: 20px;
+    right: 29px;
+  }
+
+  .header__title {
+    margin-inline-start: -20px;
+  }
+
+  .header__description {
+    width: 50%;
+    justify-self: end;
+  }
+}
