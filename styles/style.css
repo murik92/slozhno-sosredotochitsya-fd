@@ -210,3 +210,28 @@
 .content__link:focus-visible {
   outline: 1px solid currentColor;
 }
+
+/* Галерея */
+
+.gallery {
+  display: grid;
+  gap: 10px;
+}
+
+.gallery__title {
+  font-size: inherit;
+  font-weight: 700;
+}
+
+/* Сетка изображений */
+
+.gallery__images {
+  display: grid;
+  gap: 10px;
+}
+
+.gallery__image {
+  display: block;
+  width: 100%;
+  height: auto;
+}
