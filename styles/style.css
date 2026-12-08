@@ -280,8 +280,26 @@
     margin-inline-start: -20px;
   }
 
+  .header__title,
+  .footer__title {
+    font-size: clamp(7.5rem, 0.5625rem + 14.4531vw, 9.8125rem);
+  }
+
   .header__description {
     width: 50%;
     justify-self: end;
+  } 
+}
+
+/* Десктопная версия */
+
+@media (min-width: 1024px) {
+  .header__theme-menu {
+    justify-self: center;
+    align-self: start;
+  }
+
+  .header__theme-menu-list {
+    flex-direction: row;
   }
 }
