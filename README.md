@@ -115,6 +115,7 @@ code .
 
 - [Репозиторий проекта](https://github.com/murik92/slozhno-sosredotochitsya-fd)
 - [Результаты автотестов](https://github.com/murik92/slozhno-sosredotochitsya-fd/actions)
+- [Посмотреть работающий сайт](https://murik92.github.io/slozhno-sosredotochitsya-fd/)
 
 
 
