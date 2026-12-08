@@ -150,3 +150,57 @@
   font-weight: 700;
   line-height: 1.3;
 }
+
+/* Основной контент */
+
+.content {
+  display: grid;
+  gap: 50px;
+  padding: 40px 10px;
+  line-height: 1.3;
+}
+
+/* Текстовые секции */
+
+.content__section {
+  display: grid;
+  gap: 20px;
+}
+
+.content__section-title {
+  color: var(--section-title-color, #ff0070);
+  font-size: inherit;
+  font-weight: 700;
+}
+
+/* Текстовые карточки */
+
+.content__cards {
+  display: grid;
+  gap: 20px;
+}
+
+.content__card {
+  display: grid;
+  gap: 10px;
+}
+
+.content__card-title {
+  font-size: inherit;
+  font-weight: 700;
+}
+
+/* Текстовые ссылки */
+
+.content__link {
+  text-decoration: none;
+  text-shadow: 2px 2px 0 var(--accent-color, #ff0070);
+}
+
+.content__link:hover {
+  border-bottom: 1px solid currentColor;
+}
+
+.content__link:focus-visible {
+  outline: 1px solid currentColor;
+}
