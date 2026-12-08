@@ -1,4 +1,7 @@
+
 /* Основные стили проекта. Это стили для темы, которую вы верстаете первой. */
+
+/* Страница */
 
 .page {
   font-family: var(--font-family, monospace);
@@ -9,4 +12,141 @@
   background-position: center;
   background-size: cover;
   background-attachment: fixed;
+}
+
+/* Декоративные уголки */
+
+.decorated-zone {
+  position: relative;
+}
+
+/* Верхний правый уголок */
+
+.decorated-zone::before {
+  content: '';
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 25px;
+  height: 25px;
+  border-top: 1px solid var(--decor-color, #ff0070);
+  border-right: 1px solid var(--decor-color, #ff0070);
+}
+
+/* Нижний левый уголок */
+
+.decorated-zone::after {
+  content: '';
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  width: 25px;
+  height: 25px;
+  border-bottom: 1px solid var(--decor-color, #ff0070);
+  border-left: 1px solid var(--decor-color, #ff0070);
+}
+
+/* Текст с цветной подложкой */
+
+.title-decor {
+  color: var(--title-decor-color, #000028);
+  background-color: var(--accent-color, #ff0070);
+}
+
+/* Шапка */
+
+.header {
+  display: grid;
+  grid-template-rows: 1fr auto 1fr;
+  height: 100vh;
+  min-height: 668px;
+  padding: 10px;
+}
+
+/* Индикатор REC */
+
+.header__rec {
+  position: absolute;
+  top: 10px;
+  right: 19px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--decor-color, #ff0070);
+  line-height: 25px;
+}
+
+/* Светящаяся точка */
+
+.header__rec::after {
+  content: '';
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background-color: var(--decor-color, #ff0070);
+  box-shadow: 0 0 4px 2px var(--decor-color, #ff0070);
+}
+
+/* Переключатель цветовых тем */
+
+.header__theme-menu {
+  justify-self: end;
+  align-self: center;
+}
+
+.header__theme-menu-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Кнопки переключателя тем */
+
+.header__theme-menu-button {
+  min-width: 70px;
+  padding: 3px 12px;
+  border: 1px solid transparent;
+  color: var(--decor-color, #ff0070);
+  background-color: transparent;
+  line-height: 1;
+  text-transform: lowercase;
+  cursor: pointer;
+}
+
+/* Активная кнопка */
+
+.header__theme-menu-button_active {
+  border-color: currentColor;
+  pointer-events: none;
+}
+
+/* Наведение на кнопку */
+
+.header__theme-menu-button:hover {
+  border-color: var(--button-hover-color, rgba(255, 0, 112, 0.4));
+}
+
+/* Фокус с клавиатуры */
+
+.header__theme-menu-button:focus-visible {
+  outline: none;
+  border-bottom-color: currentColor;
+}
+
+/* Главный заголовок */
+
+.header__title {
+  color: var(--title-color, #db00ff);
+  font-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
+  font-weight: 700;
+  line-height: 0.83;
+  text-shadow: 4px 4px 0 var(--accent-color, #ff0070);
+}
+
+/* Вводный текст */
+
+.header__description {
+  align-self: center;
+  font-weight: 700;
+  line-height: 1.3;
 }

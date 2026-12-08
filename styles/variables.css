@@ -1,16 +1,33 @@
+
 /*
   Переменные для вашего проекта
   и их переопределение под различные устройства
 */
+
 :root {
+  /* Типографика */
+
   --font-family: 'IBM Plex mono', monospace;
   --font-size: 18px;
+
+  /* Фон страницы */
+
   --background-color: #000028;
   --background-image: url(../images/cover-image-dark.png);
+
+  /* Цвета текста и заголовков */
+
   --text-color: #f1b2ce;
-  --accent-color: #ff0070;
   --title-color: #db00ff;
   --section-title-color: #ff0070;
   --title-decor-color: #000028;
+
+  /* Акцентные и декоративные цвета */
+
+  --accent-color: #ff0070;
   --decor-color: #ff0070;
+
+  /* Состояния интерактивных элементов */
+
+  --button-hover-color: rgba(255, 0, 112, 0.4);
 }
